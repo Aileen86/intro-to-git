@@ -1,0 +1,15 @@
+hi this is my first file
+This is an introduction chapter. 
+
+Github basics
+1. created an account
+2. Create a GitHub account
+3. Fork the repo to my account: https://github.com/Aileen86/intro-to-git
+4.Click code > codespace > create codespace
+5. In the terminal:
+6.Create branch
+    1.Git checkout
+    2.Create file/ add some content
+    3. Git commit
+    4 Git add
+
